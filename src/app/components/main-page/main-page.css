@@ -1,0 +1,43 @@
+.sorting-hat-container {
+  max-width: 400px;
+margin: 40px auto;
+  padding: 24px;
+  background: #f8f4e3;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  text-align: center;
+  font-family: 'Segoe UI', 'Arial', sans-serif;
+}
+.name-input {
+  padding: 8px;
+  width: 80%;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  border: 1px solid #bfa76f;
+  font-size: 1rem;
+}
+.sort-btn {
+  background: #7f5a36;
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.sort-btn:hover {
+  background: #a67c52;
+}
+.result {
+  margin-top: 24px;
+  background: #fffbe6;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #bfa76f;
+}
+.house {
+  font-weight: bold;
+  color: #7f5a36;
+  font-size: 1.2em;
+}

@@ -1,0 +1,12 @@
+<div class="sorting-hat-container">
+  <h2>🧙‍♂️ Hogwarts Sorting Hat</h2>
+  <p>Enter your name to discover your Hogwarts House!</p>
+  <input type="text" [(ngModel)]="userName" placeholder="Type your name..." class="name-input" />
+  <button (click)="sorting_hat(userName)" class="sort-btn">Sort Me!</button>
+  @if(houseName){
+      <div class="result">
+        <h3>Congratulations, {{userName}}!</h3>
+        <p>You belong to <span class="house">{{houseName}}</span>!</p>
+      </div>
+  }
+</div>
